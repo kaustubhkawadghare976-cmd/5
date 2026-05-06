@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative CSS Demo - Assignment 5</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: #333;
+    }
+
+    .container {
+        background: rgba(255,255,255,0.2);
+        backdrop-filter: blur(12px);
+        border-radius: 15px;
+        padding: 30px;
+        width: 90%;
+        max-width: 800px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        transition: 0.3s;
+    }
+
+    .container:hover {
+        transform: scale(1.02);
+    }
+
+    h1 {
+        text-align: center;
+        color: #6a0572;
+        margin-bottom: 20px;
+    }
+
+    h3 {
+        margin-top: 20px;
+        color: #222;
+    }
+
+    p {
+        margin-top: 10px;
+        line-height: 1.6;
+    }
+
+    hr {
+        margin: 20px 0;
+        border: none;
+        height: 1px;
+        background: rgba(0,0,0,0.2);
+    }
+
+    /* Styled inline example */
+    .inline-demo {
+        color: #ff3e3e;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    code {
+        display: block;
+        background: rgba(0,0,0,0.1);
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-family: monospace;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Assignment 5: Types of CSS 🎨</h1>
+
+    <h3>Method 1: Internal CSS</h3>
+    <p>This entire design (background, layout, fonts) is styled using <b>Internal CSS</b> inside the &lt;style&gt; tag.</p>
+
+    <hr>
+
+    <h3>Method 2: Inline CSS</h3>
+    <p class="inline-demo">
+        This line represents Inline CSS styling applied directly to an element.
+    </p>
+
+    <hr>
+
+    <h3>Method 3: External CSS</h3>
+    <p>External CSS is used by creating a separate file and linking it:</p>
+    <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>
+
+</div>
+
+</body>
+</html>
